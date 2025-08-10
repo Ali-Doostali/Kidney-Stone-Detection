@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 Kidney Stone Detection Project
 A deep learning project for classifying and detecting kidney stones in ultrasound images using PyTorch and YOLO.
@@ -118,3 +119,7 @@ Plan: Label bounding boxes for Stone images using Roboflow, train YOLOv8 model.
 
 Next Steps
 Complete Step 2: Object detection with YOLOv8
+=======
+# Kidney-Stone-Detection
+Deep learning project for kidney stone classification and detection
+>>>>>>> 766f6c275f4ee59e68394383bf7f1e949647f524
